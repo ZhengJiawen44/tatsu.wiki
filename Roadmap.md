@@ -1,0 +1,6 @@
+# Date time separation
+* Right now you cannot create a todo without specifying a start date and end date. 
+* Both of these should be optional to follow RFC 5545 more closely.
+
+# Sync to a CalDav server
+* Sync to one or more caldav server to manage todos/events from sanity.
