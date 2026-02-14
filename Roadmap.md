@@ -4,3 +4,4 @@
 
 # Sync to a CalDav server
 * Sync to one or more caldav server to manage todos/events from sanity.
+* reading material: https://sabre.io/dav/building-a-caldav-client/
