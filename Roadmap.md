@@ -5,4 +5,7 @@
 # Sync to a CalDav server
 * Sync to one or more caldav server to manage todos/events from sanity.
 * reading material: https://sabre.io/dav/building-a-caldav-client/.
-* support VTODO primarily and gradually support VEVENT.
+* support VTODO primarily and gradually support VEVENT/VJOURNAL.
+
+# Notifications
+* Browser push notifications and reminders.
