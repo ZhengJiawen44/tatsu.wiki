@@ -1,8 +1,8 @@
-# Date time separation
+# Date time separation (completed)
 * Right now you cannot create a todo without specifying a start date and end date. 
 * Both of these should be optional to follow RFC 5545 more closely.
 
-# Sync to a CalDav server
+# Sync to a CalDav server (working)
 * Sync to one or more caldav server to manage todos/events from sanity.
 * reading material: https://sabre.io/dav/building-a-caldav-client/.
 * support VTODO primarily and gradually support VEVENT/VJOURNAL.
