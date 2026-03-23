@@ -9,6 +9,9 @@
 # Notifications
 * Browser push notifications and reminders.
 
+# Global Search
+
+
 
 # Completed
 ### Date time separation.
