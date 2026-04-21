@@ -1,11 +1,16 @@
 # Sync to a CalDav server (remote to local sync done).
-### * background:
+### TLDR:
 * Sync to one or more caldav server to manage todos/events from sanity.
 * reading material: 
     * https://sabre.io/dav/building-a-caldav-client/
     * https://tsdav.vercel.app/docs/caldav/syncCalendars
-
 * support VEVENT primarily and gradually support VTODO/VJOURNAL.
+
+1. support remote to local sync; remote calendars and their event objects needs to be saved to local database. 
+2. support local to remote; crud operations should update remote and trigger re-sync.
+3. when user un-syncs, remove caldav account and all local objects that were tied to remote.
+4. when user re-syncs, get created, updated, and deleted calendar and calendar objects(events) and update local db.
+5. VEVENT is to be mirrored to local todo table. VTODO is not currently synced but will be later, the system will be able to work with both VEVENT and VTODO and display them as one object.
 
 
 # Notifications
