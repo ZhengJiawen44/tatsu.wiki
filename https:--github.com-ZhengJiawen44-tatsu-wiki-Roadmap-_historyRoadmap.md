@@ -6,7 +6,7 @@
     * https://tsdav.vercel.app/docs/caldav/syncCalendars
 * support VEVENT primarily and gradually support VTODO/VJOURNAL.
 
-### ### Requirements:
+### Requirements:
 1. support remote to local sync; remote calendars and their event objects needs to be saved to local database. 
 2. support local to remote; crud operations should update remote and trigger re-sync.
 3. when user un-syncs, remove caldav account and all local objects that were tied to remote.
