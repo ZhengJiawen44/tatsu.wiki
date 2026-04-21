@@ -4,7 +4,8 @@
     * https://sabre.io/dav/building-a-caldav-client/
     * https://tsdav.vercel.app/docs/caldav/syncCalendars
 
-* support VTODO primarily and gradually support VEVENT/VJOURNAL.
+* support VEVENT primarily and gradually support VTODO/VJOURNAL.
+
 
 # Notifications
 * Browser push notifications and reminders.
