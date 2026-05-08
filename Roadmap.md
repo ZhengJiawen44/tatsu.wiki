@@ -27,3 +27,6 @@
 * Both of these should be optional to follow RFC 5545 more closely.
 
 ### Misc: Options to change timezone.
+
+### two way sync for apple.
+* pretty much done except for some edge cases like todo instance sync
