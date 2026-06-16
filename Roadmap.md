@@ -2,7 +2,7 @@
 ### TLDR:
 * Sync to one or more caldav server to manage todos/events from sanity.
 * reading material: 
-    * https://devguide.calconnect.org/
+    * https://devguide.calconnect.org/icalendar/
     * https://sabre.io/dav/building-a-caldav-client/
     * https://tsdav.vercel.app/docs/caldav/syncCalendars
 * support VEVENT primarily and gradually support VTODO/VJOURNAL.
