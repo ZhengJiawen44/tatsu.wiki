@@ -17,3 +17,8 @@
 5. when user un-syncs, remove caldav account and all local objects that were tied to remote.✅
 6. when user re-syncs, get created, updated, and deleted calendar and calendar objects(events) and update local db.✅
 7. VEVENT is to be mirrored to local todo table. VTODO is not currently synced but will be later, the system will be able to work with both VEVENT and VTODO and display them as one object.✅ (VTODO is not supported, only VEVENTS)
+
+# Misc Resources
+## how to sync to access google caldav api:
+https://tsdav.vercel.app/cloud-providers/
+https://developers.google.com/identity/protocols/oauth2
