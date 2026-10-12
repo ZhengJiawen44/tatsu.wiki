@@ -1,6 +1,9 @@
 # PENDING 1: support more caldav providers.
 * currently only supports apple calendars, want to support others like google, outlook etc.
+UPDATE: now support every calendar except google calendar
 
+# PENDING 2: add fullstack observabillity
+* aid in debugging online bugs
 
 # PENDING 2: Misc nice-to-haves
 * Options to change timezone.
@@ -22,3 +25,6 @@
 ### how to sync to access google caldav api:
 https://tsdav.vercel.app/cloud-providers/
 https://developers.google.com/identity/protocols/oauth2
+
+### fullstack observability with grafana:
+https://grafana.com/docs/grafana-cloud/observe-and-act/monitor-applications/frontend-observability/get-started/instrument-nextjs/
