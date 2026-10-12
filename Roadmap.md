@@ -1,5 +1,6 @@
 # PENDING 1: support more caldav providers.
 * currently only supports apple calendars, want to support others like google, outlook etc.
+
 UPDATE: now support every calendar except google calendar
 
 # PENDING 2: add fullstack observabillity
