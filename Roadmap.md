@@ -6,8 +6,7 @@ UPDATE: now support every calendar except google calendar
 # PENDING 2: add fullstack observabillity
 * aid in debugging online bugs
 
-# PENDING 2: Misc nice-to-haves
-* Options to change timezone.
+# PENDING 3: Misc nice-to-haves
 * Browser push notifications and reminders.
 * Global Search
 
